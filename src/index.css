@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --color-aca-blue: #1A4ED4;
+  --color-aca-dark: #0F172A;
+  --color-aca-yellow: #FACC15;
+  --color-aca-white: #FFFFFF;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-white text-aca-dark antialiased;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight transition-colors duration-300;
+  }
+}
+
+.aca-gradient-blue {
+  background: linear-gradient(135deg, #1A4ED4 0%, #0F172A 100%);
+}
+
+.aca-card {
+  @apply bg-white border border-gray-100 shadow-sm transition-all duration-300 rounded-2xl;
+}
+
+.aca-card:hover {
+  @apply shadow-xl -translate-y-2;
+}
+
+.cta-button {
+  @apply relative overflow-hidden transition-all duration-300 transform hover:scale-105 active:scale-95;
+}
+
+.whatsapp-float {
+  @apply fixed bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-2xl hover:scale-110 transition-transform cursor-pointer flex items-center justify-center;
+}
