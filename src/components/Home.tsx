@@ -27,16 +27,17 @@ export const Hero = () => (
         transition={{ duration: 0.8 }}
       >
         <span className="inline-block bg-aca-yellow/10 text-aca-yellow px-4 py-2 rounded-full font-black text-sm uppercase tracking-[0.2em] mb-6 border border-aca-yellow/20">
-          Ajmer's Premier Coaching Hub
+          BEST INSTITUTE IN AJMER
         </span>
         <h1 className="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-8">
-          Unlock Your <br />
-          <span className="text-aca-yellow underline decoration-aca-blue underline-offset-8">Dream Career</span> in Ajmer
+          The Shiksha <br />
+          <span className="text-aca-yellow underline decoration-aca-blue underline-offset-8">Institute</span>
         </h1>
         <p className="text-white/80 text-xl font-medium mb-12 leading-relaxed max-w-xl">
-          Leading the way in JEE, NEET, and Foundation excellence. 
-          Expert faculty, proven results, and a personalized approach for every student.
+          Empowering Secondary, Senior-Secondary Science & Commerce students in Ajmer. 
+          Expert Ph.D physics mentorship with high board & competitive selection rates.
         </p>
+
 
         <div className="flex flex-col sm:flex-row gap-6 mb-16">
           <Link to="/admission">
@@ -115,7 +116,7 @@ export const FeatureSection = () => {
   return (
     <section className="py-32 bg-white relative">
       <div className="max-w-7xl mx-auto px-6 text-center">
-        <SectionHeading title="Why Ajmer Career Academy?" subtitle="We provide more than just coaching; we build foundations for a lifetime of success." />
+        <SectionHeading title="Why The Shiksha Institute?" subtitle="We provide more than just traditional coaching; we build real career clarity and robust board foundations." />
         <div className="grid md:grid-cols-4 gap-12 mt-20">
           {highlights.map((h, i) => (
             <motion.div 

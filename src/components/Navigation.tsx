@@ -27,12 +27,12 @@ export const Navbar = () => {
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-white shadow-lg py-3' : 'bg-transparent py-6'}`}>
       <div className="max-w-7xl mx-auto px-6 flex justify-between items-center">
         <Link to="/" className="flex items-center gap-2 group">
-          <div className="bg-aca-blue p-2 rounded-xl text-white group-hover:rotate-12 transition-transform">
+          <div className="bg-aca-blue p-2 rounded-xl text-aca-yellow group-hover:rotate-12 transition-transform">
             <GraduationCap size={32} />
           </div>
           <div className="flex flex-col">
-            <span className={`text-2xl font-black leading-none ${isScrolled ? 'text-aca-dark' : 'text-aca-dark md:text-white'}`}>AJMER CAREER</span>
-            <span className={`text-sm font-bold tracking-[0.2em] uppercase ${isScrolled ? 'text-aca-blue' : 'text-aca-blue md:text-aca-yellow'}`}>Academy</span>
+            <span className={`text-2xl font-black leading-none ${isScrolled ? 'text-aca-dark' : 'text-aca-dark md:text-white'}`}>THE SHIKSHA</span>
+            <span className={`text-sm font-bold tracking-[0.2em] uppercase ${isScrolled ? 'text-aca-blue' : 'text-aca-blue md:text-aca-yellow'}`}>Institute</span>
           </div>
         </Link>
 
@@ -116,10 +116,10 @@ export const Footer = () => (
       <div className="col-span-1 md:col-span-1">
         <div className="flex items-center gap-2 mb-6">
           <GraduationCap className="text-aca-yellow" size={32} />
-          <span className="text-2xl font-black text-white">AJMER CAREER ACADEMY</span>
+          <span className="text-2xl font-black text-white">THE SHIKSHA INSTITUTE</span>
         </div>
         <p className="text-white/60 leading-relaxed font-medium">
-          The most trusted name in Ajmer for JEE, NEET, and Foundation coaching. Shaping careers since 2010.
+          The best coaching institute in Ajmer. Empowering student minds with high-grade secondary, senior-secondary science & commerce education.
         </p>
       </div>
       <div>
@@ -132,16 +132,17 @@ export const Footer = () => (
         </ul>
       </div>
       <div>
-        <h4 className="text-lg font-bold mb-6 text-aca-yellow uppercase tracking-widest">Ajmer Branches</h4>
+        <h4 className="text-lg font-bold mb-6 text-aca-yellow uppercase tracking-widest">Our Location</h4>
         <ul className="space-y-4 text-white/70">
-          <li>Vaishali Nagar Branch</li>
-          <li>Adarsh Nagar Campus</li>
-          <li>Kaisar Ganj Centre</li>
+          <li>83, Vaishali Rd,</li>
+          <li>LIC Colony, Ajmer,</li>
+          <li>Rajasthan 305001</li>
+          <li className="font-bold text-aca-yellow">Ph: 7976827127</li>
         </ul>
       </div>
       <div>
         <h4 className="text-lg font-bold mb-6 text-aca-yellow uppercase tracking-widest">Newsletter</h4>
-        <p className="text-white/60 mb-4 text-sm font-medium">Get latest updates on exams and batches.</p>
+        <p className="text-white/60 mb-4 text-sm font-medium">Stay updated with our academic calendars.</p>
         <div className="flex gap-2">
           <input className="bg-white/5 border border-white/10 rounded-lg px-4 py-3 flex-1 outline-none focus:border-aca-yellow transition-colors" placeholder="Email Address" />
           <button className="bg-aca-yellow text-aca-dark font-black px-4 rounded-lg">GO</button>
@@ -149,7 +150,7 @@ export const Footer = () => (
       </div>
     </div>
     <div className="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
-      <p className="text-white/40 text-sm font-medium">© 2026 Ajmer Career Academy. All rights reserved.</p>
+      <p className="text-white/40 text-sm font-medium">© 2026 The shiksha institute. All rights reserved.</p>
       <div className="flex gap-6 text-sm font-bold text-white/40 uppercase tracking-widest">
         <a href="#" className="hover:text-white transition-colors">Privacy</a>
         <a href="#" className="hover:text-white transition-colors">Terms</a>

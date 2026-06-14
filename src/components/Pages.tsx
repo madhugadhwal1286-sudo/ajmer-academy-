@@ -157,17 +157,18 @@ export const AdmissionPage = () => (
           <div className="space-y-3">
             <label className="text-xs font-black uppercase tracking-widest text-aca-blue">Interested Course</label>
             <select className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl px-6 py-4 outline-none focus:border-aca-blue transition-colors font-bold">
-              <option>JEE Advanced Pathway</option>
-              <option>NEET Medical Elite</option>
-              <option>Class 11-12 Foundations</option>
-              <option>Class 9-10 Pre-Foundation</option>
+              <option>Secondary Education (7th, 8th, 9th & 10th)</option>
+              <option>Class 11th & 12th Science Stream</option>
+              <option>Class 11th & 12th Commerce Stream</option>
+              <option>Tutoring & Career Counselling Sessions</option>
             </select>
           </div>
 
           <div className="space-y-3">
             <label className="text-xs font-black uppercase tracking-widest text-aca-blue">School Name & Grade</label>
-            <input className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl px-6 py-4 outline-none focus:border-aca-blue transition-colors font-bold" placeholder="E.g. St. Anselm's Pink City, 10th Grade" />
+            <input className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl px-6 py-4 outline-none focus:border-aca-blue transition-colors font-bold" placeholder="E.g. St. Anselm's Ajmer, 10th Grade" />
           </div>
+
 
           <Button type="submit" className="w-full py-6 text-xl">Submit Admission Query</Button>
           <p className="text-center text-xs text-gray-400 font-bold uppercase tracking-widest mt-6">
@@ -181,7 +182,7 @@ export const AdmissionPage = () => (
 
 export const ContactPage = () => (
   <div className="min-h-screen">
-    <PageHeader title="Reach Us" subtitle="Visit Ajmer's top coaching centre and start your success journey." />
+    <PageHeader title="Reach Us" subtitle="Visit The Shiksha Institute in Vaishali, Ajmer and start your academic journey." />
     <section className="py-24 px-6">
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-12">
@@ -195,7 +196,7 @@ export const ContactPage = () => (
               <div>
                 <h4 className="text-xl font-black mb-2">Main Campus</h4>
                 <p className="text-gray-500 font-bold leading-relaxed">
-                  Near Vaishali Nagar Circle, Main Market Road,<br />
+                  83, Vaishali Rd, LIC Colony,<br />
                   Ajmer, Rajasthan - 305001
                 </p>
               </div>
@@ -208,8 +209,8 @@ export const ContactPage = () => (
               <div>
                 <h4 className="text-xl font-black mb-2">Call/WhatsApp Support</h4>
                 <p className="text-gray-500 font-bold leading-relaxed">
-                  +91-99999-99999 (Head Office)<br />
-                  +91-88888-88888 (Admission Helpdesk)
+                  +91 7976827127 (Admissions Office)<br />
+                  +91-7976827127 (Doubt & Batches Desk)
                 </p>
               </div>
             </div>
@@ -221,23 +222,41 @@ export const ContactPage = () => (
               <div>
                 <h4 className="text-xl font-black mb-2">Email Inquiries</h4>
                 <p className="text-gray-500 font-bold leading-relaxed underline">
-                  contact@ajmercareer.com<br />
-                  admissions@ajmercareer.com
+                  shikshainstituteajmer@gmail.com<br />
+                  admissions@shikshainstitute.com
                 </p>
               </div>
             </div>
           </div>
 
           <div className="flex gap-4">
-             <Button className="px-6 py-4 flex items-center gap-2">
-                <MessageSquare size={20} /> Chat on WhatsApp
-             </Button>
+             <a 
+               href="https://wa.me/917976827127" 
+               target="_blank" 
+               rel="noopener noreferrer"
+               className="inline-block"
+             >
+               <Button className="px-6 py-4 flex items-center gap-2">
+                  <MessageSquare size={20} /> Chat on WhatsApp
+               </Button>
+             </a>
+             
+             <a 
+               href="https://maps.google.com/maps?q=The+shiksha+institute+83+Vaishali+Rd+LIC+Colony+Ajmer"
+               target="_blank" 
+               rel="noopener noreferrer"
+               className="inline-block"
+             >
+               <Button variant="outline" className="px-6 py-4">
+                  Open in Google Maps
+               </Button>
+             </a>
           </div>
         </div>
 
         <div className="aca-card overflow-hidden h-[600px] shadow-2xl">
           <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114311.23348123281!2d74.5683933!3d26.4498954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396be6d8fc38e595%3A0x1091ad83138a53d!2sAjmer%2C%20Rajasthan!5e0!3m2!1sen!2sin!4v1713685528000!5m2!1sen!2sin" 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3570.6695279402517!2d74.6224354256608!3d26.490533502936712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396be7b274af6c25%3A0x73130a50ebdfa8b7!2sThe%20Shiksha%20Institute!5e0!3m2!1sen!2sin!4v1713685528000!5m2!1sen!2sin" 
             width="100%" 
             height="100%" 
             style={{ border: 0 }} 
