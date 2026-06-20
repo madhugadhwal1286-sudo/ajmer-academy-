@@ -157,16 +157,16 @@ export const AdmissionPage = () => (
           <div className="space-y-3">
             <label className="text-xs font-black uppercase tracking-widest text-aca-blue">Interested Course</label>
             <select className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl px-6 py-4 outline-none focus:border-aca-blue transition-colors font-bold">
-              <option>Secondary Education (7th, 8th, 9th & 10th)</option>
-              <option>Class 11th & 12th Science Stream</option>
-              <option>Class 11th & 12th Commerce Stream</option>
-              <option>Tutoring & Career Counselling Sessions</option>
+              <option>IAS & RAS Career Foundation Program</option>
+              <option>SSC (CGL, CHSL, MTS) & Government Prep</option>
+              <option>Police Exam preparation (SI & Constable)</option>
+              <option>Teacher Recruitment & Patwari Preparation</option>
             </select>
           </div>
 
           <div className="space-y-3">
-            <label className="text-xs font-black uppercase tracking-widest text-aca-blue">School Name & Grade</label>
-            <input className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl px-6 py-4 outline-none focus:border-aca-blue transition-colors font-bold" placeholder="E.g. St. Anselm's Ajmer, 10th Grade" />
+            <label className="text-xs font-black uppercase tracking-widest text-aca-blue">Highest Qualification & Target Exam</label>
+            <input className="w-full bg-gray-50 border-2 border-gray-100 rounded-xl px-6 py-4 outline-none focus:border-aca-blue transition-colors font-bold" placeholder="E.g. Graduate, IAS Target" />
           </div>
 
 
@@ -182,7 +182,7 @@ export const AdmissionPage = () => (
 
 export const ContactPage = () => (
   <div className="min-h-screen">
-    <PageHeader title="Reach Us" subtitle="Visit The Shiksha Institute in Vaishali, Ajmer and start your academic journey." />
+    <PageHeader title="Reach Us" subtitle="Visit Panorama Coaching Institute at Savitri Chouraha, Ajmer and start your preparation journey." />
     <section className="py-24 px-6">
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-16 items-center">
         <div className="space-y-12">
@@ -196,7 +196,8 @@ export const ContactPage = () => (
               <div>
                 <h4 className="text-xl font-black mb-2">Main Campus</h4>
                 <p className="text-gray-500 font-bold leading-relaxed">
-                  83, Vaishali Rd, LIC Colony,<br />
+                  Panorama Institute, Savitri Chouraha,<br />
+                  near Jawahar Rangmanch, Suraj Vihar Colony,<br />
                   Ajmer, Rajasthan - 305001
                 </p>
               </div>
@@ -209,8 +210,8 @@ export const ContactPage = () => (
               <div>
                 <h4 className="text-xl font-black mb-2">Call/WhatsApp Support</h4>
                 <p className="text-gray-500 font-bold leading-relaxed">
-                  +91 7976827127 (Admissions Office)<br />
-                  +91-7976827127 (Doubt & Batches Desk)
+                  +91-7891944439 (Admissions Office)<br />
+                  +91-7891944439 (Batch Coordinator)
                 </p>
               </div>
             </div>
@@ -222,8 +223,8 @@ export const ContactPage = () => (
               <div>
                 <h4 className="text-xl font-black mb-2">Email Inquiries</h4>
                 <p className="text-gray-500 font-bold leading-relaxed underline">
-                  shikshainstituteajmer@gmail.com<br />
-                  admissions@shikshainstitute.com
+                  panoramaajmer@gmail.com<br />
+                  info@panoramainstitute.com
                 </p>
               </div>
             </div>
@@ -231,7 +232,7 @@ export const ContactPage = () => (
 
           <div className="flex gap-4">
              <a 
-               href="https://wa.me/917976827127" 
+               href="https://wa.me/917891944439" 
                target="_blank" 
                rel="noopener noreferrer"
                className="inline-block"
@@ -242,21 +243,21 @@ export const ContactPage = () => (
              </a>
              
              <a 
-               href="https://maps.google.com/maps?q=The+shiksha+institute+83+Vaishali+Rd+LIC+Colony+Ajmer"
+               href="https://maps.google.com/maps?vet=10CAAQoqAOahcKEwjYxq-RqouVAxUAAAAAHQAAAAAQIg..i&rlz=1C1ONGR_enIN1067IN1067&sca_esv=51707b364e030c74&udm=1&pvq=Cg0vZy8xMWNuOXRxNnBy&lqi=ChFpbnN0aXR1dGUgbmVhciBtZUi3teyc0auAgAhaGxAAGAAYARgCIhFpbnN0aXR1dGUgbmVhciBtZZIBD2NvYWNoaW5nX2NlbnRlcg&fvr=1&cs=0&um=1&ie=UTF-8&fb=1&gl=in&sa=X&ftid=0x396be6f8cbf8e32f:0x42052a5c400e2496"
                target="_blank" 
                rel="noopener noreferrer"
                className="inline-block"
              >
                <Button variant="outline" className="px-6 py-4">
                   Open in Google Maps
-               </Button>
+                </Button>
              </a>
           </div>
         </div>
 
         <div className="aca-card overflow-hidden h-[600px] shadow-2xl">
           <iframe 
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3570.6695279402517!2d74.6224354256608!3d26.490533502936712!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396be7b274af6c25%3A0x73130a50ebdfa8b7!2sThe%20Shiksha%20Institute!5e0!3m2!1sen!2sin!4v1713685528000!5m2!1sen!2sin" 
+            src="https://maps.google.com/maps?q=Panorama+Institute,+Savitri+Chouraha,+near+Jawahar+Rangmanch,+Colony,+Ajmer,+Rajasthan+305001&t=&z=15&ie=UTF8&iwloc=&output=embed" 
             width="100%" 
             height="100%" 
             style={{ border: 0 }} 

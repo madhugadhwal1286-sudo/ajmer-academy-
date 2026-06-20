@@ -4,9 +4,9 @@
 @theme {
   --font-display: "Outfit", sans-serif;
   --font-sans: "Plus Jakarta Sans", sans-serif;
-  --color-aca-blue: #1A4ED4;
+  --color-aca-blue: #02428C; /* Narayana Royal Blue */
   --color-aca-dark: #0F172A;
-  --color-aca-yellow: #FACC15;
+  --color-aca-yellow: #F37021; /* Narayana Sunrise Orange */
   --color-aca-white: #FFFFFF;
 }
 
@@ -21,7 +21,7 @@
 }
 
 .aca-gradient-blue {
-  background: linear-gradient(135deg, #1A4ED4 0%, #0F172A 100%);
+  background: linear-gradient(135deg, #02428C 0%, #061A36 100%);
 }
 
 .aca-card {

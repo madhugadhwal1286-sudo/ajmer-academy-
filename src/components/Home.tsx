@@ -27,15 +27,15 @@ export const Hero = () => (
         transition={{ duration: 0.8 }}
       >
         <span className="inline-block bg-aca-yellow/10 text-aca-yellow px-4 py-2 rounded-full font-black text-sm uppercase tracking-[0.2em] mb-6 border border-aca-yellow/20">
-          BEST INSTITUTE IN AJMER
+          BEST INSTITUTE FOR COMPETITIVE EXAM
         </span>
         <h1 className="text-5xl md:text-7xl font-black text-white leading-[1.1] mb-8">
-          The Shiksha <br />
-          <span className="text-aca-yellow underline decoration-aca-blue underline-offset-8">Institute</span>
+          Panorama <br />
+          <span className="text-aca-yellow underline decoration-aca-blue underline-offset-8">Coaching</span>
         </h1>
         <p className="text-white/80 text-xl font-medium mb-12 leading-relaxed max-w-xl">
-          Empowering Secondary, Senior-Secondary Science & Commerce students in Ajmer. 
-          Expert Ph.D physics mentorship with high board & competitive selection rates.
+          Empowering Central & State competitive exam aspirants in Ajmer. 
+          Expert administrative coaching with high selection rates in IAS, RAS, Police, SSC, Teacher, and Patwari streams.
         </p>
 
 
@@ -53,7 +53,7 @@ export const Hero = () => (
             ))}
             <div className="ml-4 text-white">
               <div className="flex items-center gap-1">
-                <Star className="text-aca-yellow fill-aca-yellow" size={16} />
+                <Star className="text-amber-400 fill-amber-400" size={16} />
                 <span className="font-black text-lg">4.9/5</span>
               </div>
               <p className="text-xs uppercase font-bold tracking-widest text-white/60">Ajmer's Top Rated</p>
@@ -85,9 +85,9 @@ export const Hero = () => (
       >
         <div className="relative rounded-[40px] overflow-hidden border-[10px] border-white/10 shadow-2xl">
           <img 
-            src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?q=80&w=2000&auto=format&fit=crop" 
-            alt="Classroom" 
-            className="w-full h-full object-cover"
+            src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAGvBHkw3fB_U9dlnFii6jQOGbb8pwVcrWqYCsZHsd5L3rj9ed4jdf72Q5-1HRaKVG7fl_Er3S17jouWepK3sn0_kxXvqRSW6DktJTgEGuZ1vT-M3ARf_Ug9Vq_FE98iIg6waYeRyJIlg84=s680-w680-h510-rw" 
+            alt="Panorama Coaching Institute" 
+            className="w-full h-[500px] object-cover"
           />
           <div className="absolute inset-0 bg-aca-blue/10" />
         </div>
@@ -116,7 +116,7 @@ export const FeatureSection = () => {
   return (
     <section className="py-32 bg-white relative">
       <div className="max-w-7xl mx-auto px-6 text-center">
-        <SectionHeading title="Why The Shiksha Institute?" subtitle="We provide more than just traditional coaching; we build real career clarity and robust board foundations." />
+        <SectionHeading title="Why Panorama Coaching Institute?" subtitle="We provide more than just traditional coaching; we build real career clarity and comprehensive preparation for government exams." />
         <div className="grid md:grid-cols-4 gap-12 mt-20">
           {highlights.map((h, i) => (
             <motion.div 
@@ -149,7 +149,7 @@ export const CoursesSnippet = () => (
           <div key={i} className="aca-card overflow-hidden h-full flex flex-col">
             <div className="h-56 relative overflow-hidden">
               <img src={c.image} alt={c.name} className="w-full h-full object-cover transition-transform duration-700 hover:scale-110" />
-              <div className="absolute bottom-4 left-4 bg-aca-yellow text-aca-dark px-3 py-1 rounded-lg font-black text-[10px] uppercase tracking-widest">
+              <div className="absolute bottom-4 left-4 bg-aca-yellow text-white px-3 py-1 rounded-lg font-black text-[10px] uppercase tracking-widest">
                 Enrolling Now
               </div>
             </div>
